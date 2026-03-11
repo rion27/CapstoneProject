@@ -1,0 +1,100 @@
+2026-03-10 12:12:49,870 - INFO - ====== WebDriver manager ======
+2026-03-10 12:12:51,671 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-10 12:12:51,833 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-10 12:12:51,928 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-10 12:12:52,563 - INFO - WebDriver version 145.0.7632.117 selected
+2026-03-10 12:12:52,573 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-03-10 12:12:52,574 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-03-10 12:12:52,835 - INFO - Driver downloading response is 200
+2026-03-10 12:12:54,357 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-10 12:12:54,667 - INFO - Driver has been saved in cache [C:\Users\rionb\.wdm\drivers\chromedriver\win64\145.0.7632.117]
+2026-03-10 12:12:57,580 - INFO - Starting flight booking E2E test
+2026-03-10 12:12:57,581 - INFO - Opening flights homepage
+2026-03-10 12:13:05,087 - INFO - Validating homepage loaded
+2026-03-10 12:13:05,094 - INFO - Selecting departure city: Mumbai
+2026-03-10 12:13:09,547 - INFO - Selecting arrival city: Guwahati
+2026-03-10 12:13:13,766 - INFO - Selecting departure date
+2026-03-10 12:13:17,864 - INFO - Clicking search flights
+2026-03-10 12:13:22,319 - INFO - Validating search results page
+2026-03-10 12:13:24,328 - INFO - Selecting first available flight
+2026-03-10 12:13:34,741 - INFO - Validating booking page
+2026-03-10 12:13:38,172 - INFO - Selecting title: Mr
+2026-03-10 12:13:40,431 - INFO - Entering first name: Rion
+2026-03-10 12:13:41,573 - INFO - Entering last name: Barua
+2026-03-10 12:13:42,679 - INFO - Entering email: rion.barua01@testmail.com
+2026-03-10 12:13:43,833 - INFO - Selecting country code: +91
+2026-03-10 12:13:45,183 - INFO - Entering phone number: 9876543210
+2026-03-10 12:13:46,319 - INFO - Scrolling to passenger details section
+2026-03-10 12:13:48,358 - INFO - Selecting nationality: India
+2026-03-10 12:13:50,693 - INFO - Selecting DOB: 1998-03-12 00:00:00
+2026-03-10 12:13:51,461 - INFO - Entering passport number: P1234567
+2026-03-10 12:13:51,566 - INFO - Selecting payment method: Credit Card
+2026-03-10 12:13:53,714 - INFO - Accepting Terms and Conditions
+2026-03-10 12:13:56,758 - INFO - Clicking confirm booking
+2026-03-10 12:14:01,934 - INFO - Validating booking success page
+2026-03-10 12:14:06,371 - INFO - Validating passenger details: Rion Barua
+2026-03-10 12:14:08,422 - INFO - Downloading invoice
+2026-03-10 12:14:16,463 - INFO - Verifying invoice download
+2026-03-10 12:14:16,464 - INFO - Invoice validated successfully
+2026-03-10 12:14:18,776 - INFO - ====== WebDriver manager ======
+2026-03-10 12:14:20,104 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-10 12:14:20,224 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-10 12:14:20,315 - INFO - Driver [C:\Users\rionb\.wdm\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-10 12:14:21,517 - INFO - Starting flight booking E2E test
+2026-03-10 12:14:21,518 - INFO - Opening flights homepage
+2026-03-10 12:14:28,745 - INFO - Validating homepage loaded
+2026-03-10 12:14:28,751 - INFO - Selecting departure city: Mumbai
+2026-03-10 12:14:33,065 - INFO - Selecting arrival city: Guwahati
+2026-03-10 12:14:37,314 - INFO - Selecting departure date
+2026-03-10 12:14:41,406 - INFO - Clicking search flights
+2026-03-10 12:14:45,676 - INFO - Validating search results page
+2026-03-10 12:14:47,609 - INFO - Selecting first available flight
+2026-03-10 12:14:57,265 - INFO - Validating booking page
+2026-03-10 12:15:00,745 - INFO - Selecting title: Mr
+2026-03-10 12:15:02,987 - INFO - Entering first name: Arjun
+2026-03-10 12:15:04,130 - INFO - Entering last name: Sharma
+2026-03-10 12:15:05,234 - INFO - Entering email: arjun.sharma02@testmail.com
+2026-03-10 12:15:06,351 - INFO - Selecting country code: +91
+2026-03-10 12:15:07,674 - INFO - Entering phone number: 9123456780
+2026-03-10 12:15:08,792 - INFO - Scrolling to passenger details section
+2026-03-10 12:15:10,824 - INFO - Selecting nationality: India
+2026-03-10 12:15:13,212 - INFO - Selecting DOB: 1995-07-25 00:00:00
+2026-03-10 12:15:13,950 - INFO - Entering passport number: P7654321
+2026-03-10 12:15:14,071 - INFO - Selecting payment method: Credit Card
+2026-03-10 12:15:16,206 - INFO - Accepting Terms and Conditions
+2026-03-10 12:15:19,251 - INFO - Clicking confirm booking
+2026-03-10 12:15:24,443 - INFO - Validating booking success page
+2026-03-10 12:15:28,940 - INFO - Validating passenger details: Arjun Sharma
+2026-03-10 12:15:30,986 - INFO - Downloading invoice
+2026-03-10 12:15:38,987 - INFO - Verifying invoice download
+2026-03-10 12:15:38,988 - INFO - Invoice validated successfully
+2026-03-10 12:15:41,307 - INFO - ====== WebDriver manager ======
+2026-03-10 12:15:42,626 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-10 12:15:42,717 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-10 12:15:42,812 - INFO - Driver [C:\Users\rionb\.wdm\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-10 12:15:44,000 - INFO - Starting flight booking E2E test
+2026-03-10 12:15:44,000 - INFO - Opening flights homepage
+2026-03-10 12:15:51,178 - INFO - Validating homepage loaded
+2026-03-10 12:15:51,184 - INFO - Selecting departure city: Mumbai
+2026-03-10 12:15:55,506 - INFO - Selecting arrival city: Guwahati
+2026-03-10 12:15:59,742 - INFO - Selecting departure date
+2026-03-10 12:16:03,834 - INFO - Clicking search flights
+2026-03-10 12:16:08,391 - INFO - Validating search results page
+2026-03-10 12:16:10,430 - INFO - Selecting first available flight
+2026-03-10 12:16:19,608 - INFO - Validating booking page
+2026-03-10 12:16:23,192 - INFO - Selecting title: Mr
+2026-03-10 12:16:25,469 - INFO - Entering first name: Neha
+2026-03-10 12:16:26,693 - INFO - Entering last name: Kapoor
+2026-03-10 12:16:27,813 - INFO - Entering email: neha.kapoor03@testmail.com
+2026-03-10 12:16:28,963 - INFO - Selecting country code: +91
+2026-03-10 12:16:30,303 - INFO - Entering phone number: 9988776655
+2026-03-10 12:16:31,421 - INFO - Scrolling to passenger details section
+2026-03-10 12:16:33,464 - INFO - Selecting nationality: India
+2026-03-10 12:16:35,813 - INFO - Selecting DOB: 1997-11-08 00:00:00
+2026-03-10 12:16:36,552 - INFO - Entering passport number: P2468135
+2026-03-10 12:16:36,668 - INFO - Selecting payment method: Credit Card
+2026-03-10 12:16:38,811 - INFO - Accepting Terms and Conditions
+2026-03-10 12:16:41,871 - INFO - Clicking confirm booking
+2026-03-10 12:16:47,027 - INFO - Validating booking success page
+2026-03-10 12:16:51,519 - INFO - Validating passenger details: Neha Kapoor
+2026-03-10 12:16:53,565 - INFO - Downloading invoice

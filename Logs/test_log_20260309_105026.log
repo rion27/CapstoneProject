@@ -1,0 +1,182 @@
+2026-03-09 10:50:26,745 - INFO - xdist worker is: gw1
+2026-03-09 10:50:26,746 - INFO - xdist worker is: gw0
+2026-03-09 10:50:26,746 - INFO - ====== WebDriver manager ======
+2026-03-09 10:50:26,747 - INFO - ====== WebDriver manager ======
+2026-03-09 10:50:26,747 - INFO - xdist worker is: gw2
+2026-03-09 10:50:26,749 - INFO - ====== WebDriver manager ======
+2026-03-09 10:50:28,625 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:50:28,625 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:50:28,626 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:50:28,813 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:50:28,813 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:50:28,839 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:50:28,927 - INFO - Driver [C:\Users\rionb\.wdm\gw0\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 10:50:28,927 - INFO - Driver [C:\Users\rionb\.wdm\gw1\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 10:50:28,951 - INFO - Driver [C:\Users\rionb\.wdm\gw2\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 10:50:31,837 - INFO - Starting flight booking E2E test
+2026-03-09 10:50:31,840 - INFO - Opening flights homepage
+2026-03-09 10:50:31,847 - INFO - Starting round trip booking E2E test
+2026-03-09 10:50:31,849 - INFO - Starting flight booking E2E test
+2026-03-09 10:50:31,856 - INFO - Opening flights homepage
+2026-03-09 10:50:31,859 - INFO - Opening flights homepage
+2026-03-09 10:50:38,717 - INFO - Validating homepage loaded
+2026-03-09 10:50:38,723 - INFO - Selecting departure city: Mumbai
+2026-03-09 10:50:38,824 - INFO - Validating homepage loaded
+2026-03-09 10:50:38,830 - INFO - Selecting Round Trip
+2026-03-09 10:50:39,273 - INFO - Validating homepage loaded
+2026-03-09 10:50:39,280 - INFO - Selecting departure city: Mumbai
+2026-03-09 10:50:42,832 - INFO - xdist worker is: gw2
+2026-03-09 10:50:42,833 - INFO - ====== WebDriver manager ======
+2026-03-09 10:50:43,643 - INFO - Selecting arrival city: Guwahati
+2026-03-09 10:50:44,255 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:50:44,360 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:50:46,748 - INFO - Driver [C:\Users\rionb\.wdm\gw2\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 10:50:47,907 - INFO - Starting round trip booking E2E test
+2026-03-09 10:50:47,908 - INFO - Opening flights homepage
+2026-03-09 10:50:47,939 - INFO - Selecting departure date (4th last date)
+2026-03-09 10:50:52,042 - INFO - Clicking search flights button
+2026-03-09 10:50:55,697 - INFO - Validating homepage loaded
+2026-03-09 10:50:55,703 - INFO - Selecting Round Trip
+2026-03-09 10:50:56,577 - INFO - Validating search results page
+2026-03-09 10:50:56,614 - INFO - Search results page validated successfully
+2026-03-09 10:50:56,616 - INFO - Selecting first flight
+2026-03-09 10:50:58,201 - INFO - Selecting departure date
+2026-03-09 10:51:00,323 - INFO - Selecting return date
+2026-03-09 10:51:02,411 - INFO - Selecting departure city: Mumbai
+2026-03-09 10:51:06,739 - INFO - Selecting arrival city: Guwahati
+2026-03-09 10:51:09,744 - INFO - First flight selected successfully
+2026-03-09 10:51:09,745 - INFO - Validating booking page
+2026-03-09 10:51:10,949 - INFO - Clicking search flights button
+2026-03-09 10:51:13,477 - INFO - Selecting title Mr
+2026-03-09 10:51:14,197 - INFO - xdist worker is: gw1
+2026-03-09 10:51:14,197 - INFO - ====== WebDriver manager ======
+2026-03-09 10:51:15,151 - INFO - Validating search results page
+2026-03-09 10:51:15,185 - INFO - Search results page validated successfully
+2026-03-09 10:51:15,186 - INFO - Selecting first flight
+2026-03-09 10:51:15,563 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:51:15,686 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:51:15,757 - INFO - Entering first name: Rion
+2026-03-09 10:51:15,797 - INFO - Driver [C:\Users\rionb\.wdm\gw1\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 10:51:16,904 - INFO - Entering last name: Barua
+2026-03-09 10:51:16,997 - INFO - Starting round trip booking E2E test
+2026-03-09 10:51:16,998 - INFO - Opening flights homepage
+2026-03-09 10:51:18,069 - INFO - Entering email: rion.barua01@testmail.com
+2026-03-09 10:51:19,834 - INFO - Selecting country code +91
+2026-03-09 10:51:21,207 - INFO - Entering phone number: 9876543210
+2026-03-09 10:51:22,326 - INFO - Scrolling to passenger details section
+2026-03-09 10:51:24,373 - INFO - Selecting nationality India
+2026-03-09 10:51:24,669 - INFO - Validating homepage loaded
+2026-03-09 10:51:24,680 - INFO - Selecting Round Trip
+2026-03-09 10:51:26,749 - INFO - Selecting DOB: 1998-03-12 00:00:00
+2026-03-09 10:51:27,156 - INFO - Selecting departure date
+2026-03-09 10:51:27,553 - INFO - Entering passport number: P1234567
+2026-03-09 10:51:27,659 - INFO - Selecting payment method Credit Card
+2026-03-09 10:51:29,036 - INFO - First flight selected successfully
+2026-03-09 10:51:29,037 - INFO - Validating booking page
+2026-03-09 10:51:29,277 - INFO - Selecting return date
+2026-03-09 10:51:29,825 - INFO - Accepting terms and conditions
+2026-03-09 10:51:31,377 - INFO - Selecting departure city: Mumbai
+2026-03-09 10:51:32,609 - INFO - Selecting title Mr
+2026-03-09 10:51:32,870 - INFO - Clicking Confirm Booking
+2026-03-09 10:51:34,900 - INFO - Entering first name: Neha
+2026-03-09 10:51:35,683 - INFO - Selecting arrival city: Guwahati
+2026-03-09 10:51:36,040 - INFO - Entering last name: Kapoor
+2026-03-09 10:51:37,148 - INFO - Entering email: neha.kapoor03@testmail.com
+2026-03-09 10:51:38,071 - INFO - Passenger details entered and booking submitted
+2026-03-09 10:51:38,071 - INFO - Validating booking confirmation page
+2026-03-09 10:51:38,287 - INFO - Selecting country code +91
+2026-03-09 10:51:39,659 - INFO - Entering phone number: 9988776655
+2026-03-09 10:51:39,709 - INFO - Booking confirmation page loaded successfully
+2026-03-09 10:51:39,907 - INFO - Clicking search flights button
+2026-03-09 10:51:40,783 - INFO - Scrolling to passenger details section
+2026-03-09 10:51:42,713 - INFO - Validating passenger details
+2026-03-09 10:51:42,737 - INFO - Passenger details validated
+2026-03-09 10:51:42,823 - INFO - Selecting nationality India
+2026-03-09 10:51:44,268 - INFO - Validating search results page
+2026-03-09 10:51:44,308 - INFO - Search results page validated successfully
+2026-03-09 10:51:44,308 - INFO - Selecting first flight
+2026-03-09 10:51:44,741 - INFO - Clicking Download Invoice
+2026-03-09 10:51:45,162 - INFO - Selecting DOB: 1997-11-08 00:00:00
+2026-03-09 10:51:45,943 - INFO - Entering passport number: P9988776
+2026-03-09 10:51:46,051 - INFO - Selecting payment method Credit Card
+2026-03-09 10:51:47,864 - INFO - Invoice download triggered
+2026-03-09 10:51:48,215 - INFO - Accepting terms and conditions
+2026-03-09 10:51:51,266 - INFO - Clicking Confirm Booking
+2026-03-09 10:51:52,879 - INFO - Validating PDF download
+2026-03-09 10:51:52,879 - INFO - Invoice PDF successfully downloaded
+2026-03-09 10:51:52,880 - INFO - Invoice downloaded and validated successfully
+2026-03-09 10:51:54,650 - INFO - First flight selected successfully
+2026-03-09 10:51:54,650 - INFO - Validating booking page
+2026-03-09 10:51:55,212 - INFO - xdist worker is: gw0
+2026-03-09 10:51:55,213 - INFO - ====== WebDriver manager ======
+2026-03-09 10:51:56,453 - INFO - Passenger details entered and booking submitted
+2026-03-09 10:51:56,453 - INFO - Validating booking confirmation page
+2026-03-09 10:51:56,633 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:51:56,733 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 10:51:56,827 - INFO - Driver [C:\Users\rionb\.wdm\gw0\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 10:51:57,507 - INFO - Booking confirmation page loaded successfully
+2026-03-09 10:51:57,975 - INFO - Starting flight booking E2E test
+2026-03-09 10:51:57,975 - INFO - Opening flights homepage
+2026-03-09 10:51:58,142 - INFO - Selecting title Mr
+2026-03-09 10:52:00,415 - INFO - Entering first name: Rion
+2026-03-09 10:52:00,510 - INFO - Validating passenger details
+2026-03-09 10:52:00,545 - INFO - Passenger details validated
+2026-03-09 10:52:01,525 - INFO - Entering last name: Barua
+2026-03-09 10:52:02,552 - INFO - Clicking Download Invoice
+2026-03-09 10:52:02,629 - INFO - Entering email: rion.barua01@testmail.com
+2026-03-09 10:52:03,781 - INFO - Selecting country code +91
+2026-03-09 10:52:05,138 - INFO - Entering phone number: 9876543210
+2026-03-09 10:52:05,153 - INFO - Validating homepage loaded
+2026-03-09 10:52:05,160 - INFO - Selecting departure city: Mumbai
+2026-03-09 10:52:05,699 - INFO - Invoice download triggered
+2026-03-09 10:52:06,263 - INFO - Scrolling to passenger details section
+2026-03-09 10:52:08,303 - INFO - Selecting nationality India
+2026-03-09 10:52:09,502 - INFO - Selecting arrival city: Guwahati
+2026-03-09 10:52:10,659 - INFO - Selecting DOB: 1998-03-12 00:00:00
+2026-03-09 10:52:10,706 - INFO - Validating PDF download
+2026-03-09 10:52:10,713 - INFO - Invoice PDF successfully downloaded
+2026-03-09 10:52:10,713 - INFO - Invoice downloaded and validated successfully
+2026-03-09 10:52:11,583 - INFO - Entering passport number: P1234567
+2026-03-09 10:52:11,683 - INFO - Selecting payment method Credit Card
+2026-03-09 10:52:13,728 - INFO - Selecting departure date (4th last date)
+2026-03-09 10:52:13,852 - INFO - Accepting terms and conditions
+2026-03-09 10:52:16,908 - INFO - Clicking Confirm Booking
+2026-03-09 10:52:17,825 - INFO - Clicking search flights button
+2026-03-09 10:52:22,054 - INFO - Passenger details entered and booking submitted
+2026-03-09 10:52:22,054 - INFO - Validating booking confirmation page
+2026-03-09 10:52:22,160 - INFO - Validating search results page
+2026-03-09 10:52:22,197 - INFO - Search results page validated successfully
+2026-03-09 10:52:22,197 - INFO - Selecting first flight
+2026-03-09 10:52:23,573 - INFO - Booking confirmation page loaded successfully
+2026-03-09 10:52:26,574 - INFO - Validating passenger details
+2026-03-09 10:52:26,596 - INFO - Passenger details validated
+2026-03-09 10:52:28,612 - INFO - Clicking Download Invoice
+2026-03-09 10:52:31,696 - INFO - Invoice download triggered
+2026-03-09 10:52:33,969 - INFO - First flight selected successfully
+2026-03-09 10:52:33,970 - INFO - Validating booking page
+2026-03-09 10:52:36,709 - INFO - Validating PDF download
+2026-03-09 10:52:36,711 - INFO - Invoice PDF successfully downloaded
+2026-03-09 10:52:36,712 - INFO - Invoice downloaded and validated successfully
+2026-03-09 10:52:37,471 - INFO - Selecting title Mr
+2026-03-09 10:52:39,724 - INFO - Entering first name: Arjun
+2026-03-09 10:52:40,879 - INFO - Entering last name: Sharma
+2026-03-09 10:52:41,991 - INFO - Entering email: arjun.sharma02@testmail.com
+2026-03-09 10:52:43,116 - INFO - Selecting country code +91
+2026-03-09 10:52:44,460 - INFO - Entering phone number: 9123456780
+2026-03-09 10:52:45,580 - INFO - Scrolling to passenger details section
+2026-03-09 10:52:47,622 - INFO - Selecting nationality India
+2026-03-09 10:52:49,953 - INFO - Selecting DOB: 1995-07-25 00:00:00
+2026-03-09 10:52:50,661 - INFO - Entering passport number: P7654321
+2026-03-09 10:52:50,788 - INFO - Selecting payment method Credit Card
+2026-03-09 10:52:52,924 - INFO - Accepting terms and conditions
+2026-03-09 10:52:55,982 - INFO - Clicking Confirm Booking
+2026-03-09 10:53:01,111 - INFO - Passenger details entered and booking submitted
+2026-03-09 10:53:01,111 - INFO - Validating booking confirmation page
+2026-03-09 10:53:02,641 - INFO - Booking confirmation page loaded successfully
+2026-03-09 10:53:05,647 - INFO - Validating passenger details
+2026-03-09 10:53:05,670 - INFO - Passenger details validated
+2026-03-09 10:53:07,681 - INFO - Clicking Download Invoice
+2026-03-09 10:53:10,838 - INFO - Invoice download triggered
+2026-03-09 10:53:15,840 - INFO - Validating PDF download
+2026-03-09 10:53:15,841 - INFO - Invoice PDF successfully downloaded
+2026-03-09 10:53:15,850 - INFO - Invoice downloaded and validated successfully

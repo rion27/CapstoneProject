@@ -1,0 +1,26 @@
+[
+  {
+    "first_name": "Rion",
+    "last_name": "Barua",
+    "email": "rion.barua01@testmail.com",
+    "phone": "9876543210",
+    "dob": "1998-03-12",
+    "passport_number": "P1234567"
+  },
+  {
+    "first_name": "Arjun",
+    "last_name": "Sharma",
+    "email": "arjun.sharma02@testmail.com",
+    "phone": "9123456780",
+    "dob": "1995-07-25",
+    "passport_number": "P7654321"
+  },
+  {
+    "first_name": "Neha",
+    "last_name": "Kapoor",
+    "email": "neha.kapoor03@testmail.com",
+    "phone": "9988776655",
+    "dob": "1997-11-08",
+    "passport_number": "P9988776"
+  }
+]

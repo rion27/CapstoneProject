@@ -1,0 +1,166 @@
+2026-03-09 18:16:39,827 - INFO - xdist worker is: gw2
+2026-03-09 18:16:39,829 - INFO - xdist worker is: gw1
+2026-03-09 18:16:39,829 - INFO - ====== WebDriver manager ======
+2026-03-09 18:16:39,829 - INFO - ====== WebDriver manager ======
+2026-03-09 18:16:39,829 - INFO - ====== WebDriver manager ======
+2026-03-09 18:16:40,885 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:16:40,885 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:16:40,979 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:16:40,979 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:16:40,987 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:16:41,069 - INFO - Driver [C:\Users\rionb\.wdm\gw2\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 18:16:41,069 - INFO - Driver [C:\Users\rionb\.wdm\gw1\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 18:16:41,080 - INFO - Driver [C:\Users\rionb\.wdm\gw0\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 18:16:42,287 - INFO - Starting flight booking E2E test
+2026-03-09 18:16:42,288 - INFO - Starting flight booking E2E test
+2026-03-09 18:16:42,289 - INFO - Opening flights homepage
+2026-03-09 18:16:42,289 - INFO - Opening flights homepage
+2026-03-09 18:16:42,356 - INFO - Starting round trip booking E2E test
+2026-03-09 18:16:42,359 - INFO - Opening flights homepage
+2026-03-09 18:16:49,548 - INFO - Validating homepage loaded
+2026-03-09 18:16:49,554 - INFO - Selecting departure city
+2026-03-09 18:16:49,579 - INFO - Validating homepage loaded
+2026-03-09 18:16:49,585 - INFO - Selecting round trip and dates
+2026-03-09 18:16:49,610 - INFO - Validating homepage loaded
+2026-03-09 18:16:49,615 - INFO - Selecting departure city
+2026-03-09 18:16:53,940 - INFO - Selecting arrival city
+2026-03-09 18:16:54,031 - INFO - Selecting arrival city
+2026-03-09 18:16:56,235 - INFO - Selecting departure city
+2026-03-09 18:16:58,163 - INFO - Selecting departure date
+2026-03-09 18:16:58,287 - INFO - Selecting departure date
+2026-03-09 18:17:00,547 - INFO - Selecting arrival city
+2026-03-09 18:17:02,255 - INFO - Clicking search flights
+2026-03-09 18:17:02,393 - INFO - Clicking search flights
+2026-03-09 18:17:04,730 - INFO - Clicking search flights
+2026-03-09 18:17:06,918 - INFO - Validating search results page
+2026-03-09 18:17:07,073 - INFO - Validating search results page
+2026-03-09 18:17:09,172 - INFO - Selecting flight
+2026-03-09 18:17:09,176 - INFO - Selecting flight
+2026-03-09 18:17:09,666 - INFO - Validating search results page
+2026-03-09 18:17:11,501 - INFO - Selecting flight
+2026-03-09 18:17:19,302 - INFO - Validating booking page
+2026-03-09 18:17:19,528 - INFO - Validating booking page
+2026-03-09 18:17:24,331 - INFO - Validating booking page
+2026-03-09 18:17:25,196 - INFO - Entering first and last name
+2026-03-09 18:17:25,445 - INFO - Entering first and last name
+2026-03-09 18:17:27,457 - INFO - Entering email
+2026-03-09 18:17:27,721 - INFO - Entering email
+2026-03-09 18:17:28,578 - INFO - Selecting country code
+2026-03-09 18:17:28,858 - INFO - Selecting country code
+2026-03-09 18:17:29,956 - INFO - Entering Phone number
+2026-03-09 18:17:30,221 - INFO - Entering first and last name
+2026-03-09 18:17:30,253 - INFO - Entering Phone number
+2026-03-09 18:17:32,490 - INFO - Entering email
+2026-03-09 18:17:33,126 - INFO - Selecting Nationality
+2026-03-09 18:17:33,421 - INFO - Selecting Nationality
+2026-03-09 18:17:33,608 - INFO - Selecting country code
+2026-03-09 18:17:34,947 - INFO - Entering Phone number
+2026-03-09 18:17:35,495 - INFO - Selecting D.O.B.
+2026-03-09 18:17:35,807 - INFO - Selecting D.O.B.
+2026-03-09 18:17:36,386 - INFO - Entering passport details
+2026-03-09 18:17:36,526 - INFO - Choosing payment method
+2026-03-09 18:17:36,738 - INFO - Entering passport details
+2026-03-09 18:17:36,866 - INFO - Choosing payment method
+2026-03-09 18:17:38,098 - INFO - Selecting Nationality
+2026-03-09 18:17:38,752 - INFO - Accepting T&C
+2026-03-09 18:17:39,048 - INFO - Accepting T&C
+2026-03-09 18:17:40,416 - INFO - Selecting D.O.B.
+2026-03-09 18:17:40,949 - INFO - Entering passport details
+2026-03-09 18:17:41,084 - INFO - Choosing payment method
+2026-03-09 18:17:41,883 - INFO - Clicking confirm booking
+2026-03-09 18:17:42,099 - INFO - Clicking confirm booking
+2026-03-09 18:17:43,134 - INFO - Accepting T&C
+2026-03-09 18:17:46,183 - INFO - Clicking confirm booking
+2026-03-09 18:17:47,096 - INFO - Validating booking success
+2026-03-09 18:17:47,327 - INFO - Validating booking success
+2026-03-09 18:17:51,339 - INFO - Validating booking success
+2026-03-09 18:17:53,983 - INFO - Downloading invoice
+2026-03-09 18:17:53,983 - INFO - Downloading invoice
+2026-03-09 18:17:57,847 - INFO - Downloading invoice
+2026-03-09 18:18:02,226 - INFO - Invoice validated successfully
+2026-03-09 18:18:02,242 - INFO - Invoice validated successfully
+2026-03-09 18:18:04,561 - INFO - xdist worker is: gw0
+2026-03-09 18:18:04,561 - INFO - xdist worker is: gw1
+2026-03-09 18:18:04,561 - INFO - ====== WebDriver manager ======
+2026-03-09 18:18:04,561 - INFO - ====== WebDriver manager ======
+2026-03-09 18:18:05,762 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:18:05,787 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:18:05,872 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:18:05,883 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:18:05,959 - INFO - Invoice validated successfully
+2026-03-09 18:18:05,975 - INFO - Driver [C:\Users\rionb\.wdm\gw1\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 18:18:05,986 - INFO - Driver [C:\Users\rionb\.wdm\gw0\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 18:18:07,069 - INFO - Starting round trip booking E2E test
+2026-03-09 18:18:07,069 - INFO - Starting flight booking E2E test
+2026-03-09 18:18:07,070 - INFO - Opening flights homepage
+2026-03-09 18:18:07,070 - INFO - Opening flights homepage
+2026-03-09 18:18:08,221 - INFO - xdist worker is: gw2
+2026-03-09 18:18:08,221 - INFO - ====== WebDriver manager ======
+2026-03-09 18:18:09,433 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:18:09,543 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-09 18:18:09,648 - INFO - Driver [C:\Users\rionb\.wdm\gw2\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-09 18:18:10,764 - INFO - Starting round trip booking E2E test
+2026-03-09 18:18:10,764 - INFO - Opening flights homepage
+2026-03-09 18:18:14,218 - INFO - Validating homepage loaded
+2026-03-09 18:18:14,224 - INFO - Selecting round trip and dates
+2026-03-09 18:18:14,264 - INFO - Validating homepage loaded
+2026-03-09 18:18:14,274 - INFO - Selecting departure city
+2026-03-09 18:18:17,960 - INFO - Validating homepage loaded
+2026-03-09 18:18:17,966 - INFO - Selecting round trip and dates
+2026-03-09 18:18:18,645 - INFO - Selecting arrival city
+2026-03-09 18:18:21,091 - INFO - Selecting departure city
+2026-03-09 18:18:22,882 - INFO - Selecting departure date
+2026-03-09 18:18:24,600 - INFO - Selecting departure city
+2026-03-09 18:18:25,488 - INFO - Selecting arrival city
+2026-03-09 18:18:26,981 - INFO - Clicking search flights
+2026-03-09 18:18:28,871 - INFO - Selecting arrival city
+2026-03-09 18:18:29,738 - INFO - Clicking search flights
+2026-03-09 18:18:31,678 - INFO - Validating search results page
+2026-03-09 18:18:33,063 - INFO - Clicking search flights
+2026-03-09 18:18:34,123 - INFO - Selecting flight
+2026-03-09 18:18:34,376 - INFO - Validating search results page
+2026-03-09 18:18:36,476 - INFO - Selecting flight
+2026-03-09 18:18:37,119 - INFO - Validating search results page
+2026-03-09 18:18:38,939 - INFO - Selecting flight
+2026-03-09 18:18:44,303 - INFO - Validating booking page
+2026-03-09 18:18:50,393 - INFO - Entering first and last name
+2026-03-09 18:18:50,570 - INFO - Validating booking page
+2026-03-09 18:18:52,692 - INFO - Entering email
+2026-03-09 18:18:53,208 - INFO - Validating booking page
+2026-03-09 18:18:53,824 - INFO - Selecting country code
+2026-03-09 18:18:55,192 - INFO - Entering Phone number
+2026-03-09 18:18:56,531 - INFO - Entering first and last name
+2026-03-09 18:18:58,359 - INFO - Selecting Nationality
+2026-03-09 18:18:58,781 - INFO - Entering first and last name
+2026-03-09 18:18:58,796 - INFO - Entering email
+2026-03-09 18:18:59,933 - INFO - Selecting country code
+2026-03-09 18:19:00,745 - INFO - Selecting D.O.B.
+2026-03-09 18:19:00,993 - INFO - Entering email
+2026-03-09 18:19:01,291 - INFO - Entering Phone number
+2026-03-09 18:19:01,604 - INFO - Entering passport details
+2026-03-09 18:19:01,735 - INFO - Choosing payment method
+2026-03-09 18:19:02,150 - INFO - Selecting country code
+2026-03-09 18:19:03,493 - INFO - Entering Phone number
+2026-03-09 18:19:03,944 - INFO - Accepting T&C
+2026-03-09 18:19:04,507 - INFO - Selecting Nationality
+2026-03-09 18:19:06,624 - INFO - Selecting Nationality
+2026-03-09 18:19:06,875 - INFO - Selecting D.O.B.
+2026-03-09 18:19:06,999 - INFO - Clicking confirm booking
+2026-03-09 18:19:07,839 - INFO - Entering passport details
+2026-03-09 18:19:07,968 - INFO - Choosing payment method
+2026-03-09 18:19:08,944 - INFO - Selecting D.O.B.
+2026-03-09 18:19:09,566 - INFO - Entering passport details
+2026-03-09 18:19:09,712 - INFO - Choosing payment method
+2026-03-09 18:19:10,169 - INFO - Accepting T&C
+2026-03-09 18:19:11,835 - INFO - Accepting T&C
+2026-03-09 18:19:12,255 - INFO - Validating booking success
+2026-03-09 18:19:13,234 - INFO - Clicking confirm booking
+2026-03-09 18:19:14,873 - INFO - Clicking confirm booking
+2026-03-09 18:19:18,444 - INFO - Validating booking success
+2026-03-09 18:19:19,285 - INFO - Downloading invoice
+2026-03-09 18:19:20,042 - INFO - Validating booking success
+2026-03-09 18:19:25,067 - INFO - Downloading invoice
+2026-03-09 18:19:26,294 - INFO - Downloading invoice
+2026-03-09 18:19:27,590 - INFO - Invoice validated successfully
+2026-03-09 18:19:33,254 - INFO - Invoice validated successfully
+2026-03-09 18:19:34,407 - INFO - Invoice validated successfully
